@@ -1,4 +1,4 @@
-# TradeAura
+﻿# TradeAura
 
 TradeAura is a full-stack stock trading dashboard demo made from two React applications, an Express/MongoDB backend, and an optional Python/Flask market-price service.
 
@@ -54,15 +54,15 @@ Browser
   |
   +--> http://localhost:3000
   |      Public React frontend
-  |      └── signup/login
+  |      â””â”€â”€ signup/login
   |
   +--> http://localhost:3001
          Trading dashboard
-         └── Axios --> http://localhost:3002/api
+         â””â”€â”€ Axios --> http://localhost:3002/api
                           Express API
-                          ├── MongoDB
-                          ├── yahoo-finance2 market routes
-                          └── optional Flask data client --> port 5001
+                          â”œâ”€â”€ MongoDB
+                          â”œâ”€â”€ yahoo-finance2 market routes
+                          â””â”€â”€ optional Flask data client --> port 5001
 ```
 
 The dashboard and public frontend use separate ports and communicate with the backend through Axios. Authentication is maintained by an HTTP-only `token` cookie configured by the backend.
@@ -82,39 +82,39 @@ The dashboard and public frontend use separate ports and communicate with the ba
 
 ```text
 tradeaura-main/
-├── frontend/
-│   ├── public/
-│   └── src/
-│       ├── landing_page/
-│       │   ├── about/
-│       │   ├── contact/
-│       │   ├── home/
-│       │   ├── learn/
-│       │   ├── pricing/
-│       │   ├── products/
-│       │   ├── signup/
-│       │   └── support/
-│       └── utils/
-├── dashboard/
-│   ├── public/
-│   └── src/
-│       ├── components/
-│       ├── data/
-│       └── utils/
-├── backend/
-│   ├── controllers/
-│   ├── middleware/
-│   ├── model/
-│   ├── routes/
-│   ├── schemas/
-│   ├── index.js
-│   └── package.json
-├── market_service/
-│   ├── app.py
-│   └── package.json
-├── .gitignore
-├── structure.txt
-└── README.md
+â”œâ”€â”€ frontend/
+â”‚   â”œâ”€â”€ public/
+â”‚   â””â”€â”€ src/
+â”‚       â”œâ”€â”€ landing_page/
+â”‚       â”‚   â”œâ”€â”€ about/
+â”‚       â”‚   â”œâ”€â”€ contact/
+â”‚       â”‚   â”œâ”€â”€ home/
+â”‚       â”‚   â”œâ”€â”€ learn/
+â”‚       â”‚   â”œâ”€â”€ pricing/
+â”‚       â”‚   â”œâ”€â”€ products/
+â”‚       â”‚   â”œâ”€â”€ signup/
+â”‚       â”‚   â””â”€â”€ support/
+â”‚       â””â”€â”€ utils/
+â”œâ”€â”€ dashboard/
+â”‚   â”œâ”€â”€ public/
+â”‚   â””â”€â”€ src/
+â”‚       â”œâ”€â”€ components/
+â”‚       â”œâ”€â”€ data/
+â”‚       â””â”€â”€ utils/
+â”œâ”€â”€ backend/
+â”‚   â”œâ”€â”€ controllers/
+â”‚   â”œâ”€â”€ middleware/
+â”‚   â”œâ”€â”€ model/
+â”‚   â”œâ”€â”€ routes/
+â”‚   â”œâ”€â”€ schemas/
+â”‚   â”œâ”€â”€ index.js
+â”‚   â””â”€â”€ package.json
+â”œâ”€â”€ market_service/
+â”‚   â”œâ”€â”€ app.py
+â”‚   â””â”€â”€ package.json
+â”œâ”€â”€ .gitignore
+â”œâ”€â”€ structure.txt
+â””â”€â”€ README.md
 ```
 
 ## Prerequisites
@@ -357,7 +357,7 @@ Run this inside the specific frontend or dashboard directory.
 - Before production deployment, serve over HTTPS, restrict CORS origins, set secure cookies, add input validation and rate limits, and protect credentials.
 - Market data comes from external Yahoo Finance integrations and may be delayed or unavailable.
 
-## Author and License
+## Project Information
 
-- Backend package author: Parthiv
+- Project maintainer: Shreeta Mishra
 - Backend package license: ISC

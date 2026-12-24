@@ -35,7 +35,7 @@ function Footer() {
         </div>
       </div>
       <div className="footer-bottom">
-        <p>© 2025 TradeAura. All rights reserved. Built by Parthiv.</p>
+        <p>&copy; 2025 TradeAura. All rights reserved. Maintained by Shreeta Mishra.</p>
       </div>
     </footer>
   );
